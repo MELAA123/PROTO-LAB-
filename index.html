@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Simulador Protozoos</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>Simulador de Identificación de Protozoos</h1>
+<div id="count"></div>
+<div class="card">
+<img id="img">
+<div id="ans" class="hidden"></div>
+</div>
+<div class="buttons">
+<button onclick="showAns()">Mostrar respuesta (Espacio)</button>
+<button onclick="mark(true)">✅ Acierto (A)</button>
+<button onclick="mark(false)">❌ Fallé (F)</button>
+<button onclick="nextCard()">➡️ Siguiente (→)</button>
+</div>
+<script src="cards.js"></script>
+<script src="script.js"></script>
+</body></html>
